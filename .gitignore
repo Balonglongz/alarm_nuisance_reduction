@@ -1,0 +1,6 @@
+# Ignore raw datasets
+data/raw/
+
+# OS junk
+.DS_Store
+Thumbs.db
